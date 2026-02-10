@@ -1,0 +1,59 @@
+{
+  "Items": [
+    {
+      "Name": "爆伤",
+      "Level": 1,
+      "Count": 7,
+      "Description": null
+    },
+    {
+      "Name": "攻击",
+      "Level": 1,
+      "Count": 4,
+      "Description": null
+    },
+    {
+      "Name": "生命",
+      "Level": 1,
+      "Count": 2,
+      "Description": null
+    },
+    {
+      "Name": "暴击",
+      "Level": 1,
+      "Count": 1,
+      "Description": "暴击率 +1%"
+    },
+    {
+      "Name": "爆伤",
+      "Level": 3,
+      "Count": 1,
+      "Description": null
+    },
+    {
+      "Name": "爆伤",
+      "Level": 2,
+      "Count": 1,
+      "Description": null
+    },
+    {
+      "Name": "攻击",
+      "Level": 3,
+      "Count": 1,
+      "Description": null
+    },
+    {
+      "Name": "暴击",
+      "Level": 4,
+      "Count": 1,
+      "Description": null
+    }
+  ],
+  "EquippedItems": {
+    "HP": "生命|4",
+    "Speed": "射速|3",
+    "Atk": "攻击|5",
+    "Crit": "暴击|5",
+    "CritDmg": "爆伤|3"
+  }
+}
